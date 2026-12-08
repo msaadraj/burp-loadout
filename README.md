@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/burploadout-logo.png" alt="BurpLoadout" width="420"/>
+<img src="./assets/burploadout-logo-animated.svg" alt="BurpLoadout" width="420"/>
 
 ### The no-code field guide to the 21 Burp Suite extensions worth installing.
 **Recon → Access Control → Injection → Productivity → APIs.** One testing playbook for bug bounty hunters and pentesters.
