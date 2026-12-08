@@ -122,11 +122,7 @@ Build a fast, repeatable loadout that covers recon, access control, fuzzing and 
 
 ```mermaid
 flowchart LR
-    A[🎯 Set Scope] --> B[🔎 Recon<br/>JS Miner · Param Miner<br/>OpenAPI Parser]
-    B --> C[🔐 Access Control<br/>Autorize · JWT Editor<br/>SAML Raider]
-    C --> D[💉 Injection<br/>Hackvertor · Turbo Intruder<br/>Request Smuggler]
-    D --> E[🌐 APIs & Uploads<br/>InQL · Upload Scanner<br/>Content Type Converter]
-    E --> F[📝 Report<br/>Logger++ · Copy as<br/>Python-Requests]
+    A["Set Scope"] --> B["Recon"] --> C["Access Control"] --> D["Injection"] --> E["APIs & Uploads"] --> F["Report"]
     style A fill:#FF6B2C,color:#fff,stroke:#C2410C
     style F fill:#FF6B2C,color:#fff,stroke:#C2410C
 ```
@@ -272,8 +268,7 @@ Required by GAP, BurpJSLinkFinder, Autorize, HUNT, ActiveScan++ and Upload Scann
 
 For extensions not on the BApp Store (e.g. BurpJSLinkFinder, HUNT): download the `.py` or `.jar` from the official repository and load via **Extensions → Installed → Add**.
 
-> [!CAUTION]
-> Verify the source repository and review the code before loading anything into a tool that sees all your traffic.
+> ⚠️ **Caution:** Verify the source repository and review the code before loading anything into a tool that sees all your traffic.
 
 </details>
 
